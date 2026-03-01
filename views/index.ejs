@@ -1,0 +1,387 @@
+<%- include('partials/header') %>
+<%- include('partials/navbar') %>
+
+<main id="main">
+
+  <!-- ══════════════════════════════════════════════════════
+       HERO  —  circular photo · floating badges · role pills
+               · huge two-tone name · subtitle · Get In Touch
+  ══════════════════════════════════════════════════════════ -->
+  <section class="hero" id="home">
+
+    <!-- Vertical grid lines (GridzFolio signature background) -->
+    <div class="grid-lines" aria-hidden="true">
+      <span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+    </div>
+
+    <!-- Floating name badge — LEFT (dark pill with avatar) -->
+    <div class="float-badge badge-l" aria-hidden="true">
+      <span class="badge-ava badge-ava-a"><i class="fas fa-user"></i></span>
+      <span class="badge-name">K Sreela</span>
+      <!-- Small arrow / logo chip below badge -->
+      <div class="badge-chip">
+        <i class="fas fa-chart-bar"></i>
+      </div>
+    </div>
+
+    <!-- Floating name badge — RIGHT (dark pill with avatar) -->
+    <div class="float-badge badge-r" aria-hidden="true">
+      <!-- small logo icon top-right -->
+      <div class="badge-icon-top"><i class="fas fa-code"></i></div>
+      <span class="badge-ava badge-ava-b"><i class="fas fa-user"></i></span>
+      <span class="badge-name">Sreela K</span>
+    </div>
+
+    <!-- Centre content -->
+    <div class="hero-body">
+
+      <!-- Circular profile photo -->
+      <div class="hero-photo">
+       
+          <img src="/images/profile.jpg" alt="K Sreela" />
+       
+      </div>
+
+      <!-- Role pill tags -->
+      <div class="hero-pills">
+        <span class="pill">Data Analytics</span>
+        <span class="pill">Web Development</span>
+        <span class="pill">Power BI</span>
+      </div>
+
+      <!-- Two-tone giant name — "Your" muted + "Name Here" dark -->
+      <h1 class="hero-name">
+        <span class="hn-dark">Sreela&nbsp;</span><span class="hn-muted">K</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="hero-sub">
+        2+ years of experience transforming data into insights &amp; building elegant web experiences
+      </p>
+
+      <!-- CTA -->
+      <a href="#contact" class="btn-outline-pill hero-cta">Get In Touch</a>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       MY JOURNEY  —  left label, right multi-paragraph text
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section-row" id="journey">
+    <div class="section-wrap">
+
+      <div class="row-label">
+        <h2 class="section-heading">
+          <span class="sh-dark">My</span>
+          <span class="sh-muted">Journey</span>
+        </h2>
+      </div>
+
+      <div class="row-content" data-fade>
+        <p>I'm a Data Analyst and Web Developer with hands-on experience turning complex datasets into compelling visual stories. Working with Power BI, Python, SQL and modern web technologies, I build solutions that are both technically robust and visually intuitive.</p>
+        <p>I've worked across projects spanning live sports analytics, grocery sales intelligence, and full-stack web applications — always focused on clarity, performance and user experience.</p>
+        <p>I take a data-driven and user-centered approach to every project, whether it's a Power BI dashboard pulling from a live API or a pixel-perfect web app built from scratch.</p>
+        <p>I'm passionate about bridging the gap between data and design — making information accessible, actionable and beautiful for everyone who needs it.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       SKILL SET  —  left label, right: category title + bordered pill box
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section-row" id="skills">
+    <div class="section-wrap">
+
+      <div class="row-label">
+        <h2 class="section-heading">
+          <span class="sh-dark">Skill</span>
+          <span class="sh-muted">Set</span>
+        </h2>
+      </div>
+
+      <div class="row-content skills-content">
+
+        <!-- Category: Data & Analytics -->
+        <div class="skill-group" data-fade>
+          <h3 class="skill-group-title">Data &amp; Analytics</h3>
+          <div class="skill-pill-box">
+            <span class="spill">Power BI</span>
+            <span class="spill">DAX</span>
+            <span class="spill">SQL / MySQL</span>
+            <span class="spill">Python</span>
+            <span class="spill">Pandas</span>
+            <span class="spill">NumPy</span>
+            <span class="spill">Matplotlib</span>
+            <span class="spill">Seaborn</span>
+            <span class="spill">Excel</span>
+            <span class="spill">Power Query</span>
+            <span class="spill">Tableau</span>
+            <span class="spill">Data Modeling</span>
+            <span class="spill">EDA</span>
+          </div>
+        </div>
+
+        <!-- Category: Web Development -->
+        <div class="skill-group" data-fade>
+          <h3 class="skill-group-title">Web Development</h3>
+          <div class="skill-pill-box">
+            <span class="spill">HTML5</span>
+            <span class="spill">CSS3</span>
+            <span class="spill">JavaScript</span>
+            <span class="spill">Node.js</span>
+            <span class="spill">Express.js</span>
+            <span class="spill">EJS</span>
+            <span class="spill">REST APIs</span>
+            <span class="spill">Responsive Design</span>
+            <span class="spill">Flexbox</span>
+            <span class="spill">CSS Grid</span>
+            <span class="spill">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <!-- Category: Tools -->
+        <div class="skill-group" data-fade>
+          <h3 class="skill-group-title">Tools &amp; Platforms</h3>
+          <div class="skill-pill-box">
+            <span class="spill">VS Code</span>
+            <span class="spill">Figma</span>
+            <span class="spill">Jupyter Notebook</span>
+            <span class="spill">MongoDB</span>
+            <span class="spill">Postman</span>
+            <span class="spill">Google Analytics</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       WORK HISTORY / PROJECTS
+       Left: "Work History" two-tone heading
+       Right: stacked cards (logo · name · role · date · desc · pill tags)
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section-row" id="projects">
+    <div class="section-wrap">
+
+      <div class="row-label">
+        <h2 class="section-heading">
+          <span class="sh-dark">Work</span><br />
+          <span class="sh-muted">History</span>
+        </h2>
+      </div>
+
+      <div class="row-content projects-content">
+
+        <!-- ── Card 1 ── -->
+        <article class="work-card" data-fade>
+          <div class="wc-top">
+            <div class="wc-logo wc-yellow"><i class="fas fa-chart-bar"></i></div>
+            <div class="wc-info">
+              <h3 class="wc-company">Blinkit Sales Dashboard</h3>
+              <p class="wc-role">Data Analyst &middot; Power BI</p>
+            </div>
+            <a href="#" class="wc-link" aria-label="View project">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+          <p class="wc-date">Power BI &middot; DAX &middot; Excel &middot; Data Modeling</p>
+          <p class="wc-desc">
+            Interactive Power BI dashboard analysing Blinkit grocery sales data — revenue trends,
+            top-selling SKUs, city-wise performance and delivery metrics. Built with dynamic
+            slicers, drill-through pages and custom DAX measures.
+          </p>
+          <div class="wc-tags">
+            <span>Power BI</span>
+            <span>Full Project</span>
+            <span>Data Analytics</span>
+          </div>
+        </article>
+
+        <!-- ── Card 2 ── -->
+        <article class="work-card" data-fade>
+          <div class="wc-top">
+            <div class="wc-logo wc-blue"><i class="fas fa-trophy"></i></div>
+            <div class="wc-info">
+              <h3 class="wc-company">IPL Live Score Dashboard</h3>
+              <p class="wc-role">Data Analyst &middot; Power BI + API</p>
+            </div>
+            <a href="#" class="wc-link" aria-label="View project">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+          <p class="wc-date">Power BI &middot; Power Query &middot; REST API &middot; Excel</p>
+          <p class="wc-desc">
+            Live cricket score tracker connected to a real-time API via Power Query.
+            Displays match scores, player stats, run-rate graphs and team comparisons —
+            auto-refreshing every 30 seconds during live matches.
+          </p>
+          <div class="wc-tags">
+            <span>Power BI</span>
+            <span>API Integration</span>
+            <span>Live Data</span>
+          </div>
+        </article>
+
+        <!-- ── Card 3 ── -->
+        <article class="work-card" data-fade>
+          <div class="wc-top">
+            <div class="wc-logo wc-purple"><i class="fas fa-gamepad"></i></div>
+            <div class="wc-info">
+              <h3 class="wc-company">Hangman Game</h3>
+              <p class="wc-role">Web Developer &middot; JavaScript</p>
+            </div>
+            <a href="#" class="wc-link" aria-label="View project">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+          <p class="wc-date">HTML &middot; CSS &middot; Vanilla JavaScript</p>
+          <p class="wc-desc">
+            Classic word-guessing game with animated hangman drawing, multiple word categories,
+            keyboard input support, win/lose modals and a persistent high-score tracker.
+          </p>
+          <div class="wc-tags">
+            <span>JavaScript</span>
+            <span>Web App</span>
+            <span>Game Dev</span>
+          </div>
+        </article>
+
+        <!-- ── Card 4 ── -->
+        <article class="work-card" data-fade>
+          <div class="wc-top">
+            <div class="wc-logo wc-sky"><i class="fas fa-cloud-sun"></i></div>
+            <div class="wc-info">
+              <h3 class="wc-company">Weather App</h3>
+              <p class="wc-role">Web Developer &middot; REST API</p>
+            </div>
+            <a href="#" class="wc-link" aria-label="View project">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+          <p class="wc-date">HTML &middot; CSS &middot; JavaScript &middot; OpenWeatherMap API</p>
+          <p class="wc-desc">
+            Real-time weather application with city search, 5-day forecast, °C/°F toggle
+            and dynamic weather-themed backgrounds. Fully responsive with a clean UI.
+          </p>
+          <div class="wc-tags">
+            <span>JavaScript</span>
+            <span>REST API</span>
+            <span>Responsive</span>
+          </div>
+        </article>
+
+        <!-- ── Card 5 ── -->
+        <article class="work-card" data-fade>
+          <div class="wc-top">
+            <div class="wc-logo wc-green"><i class="fab fa-spotify"></i></div>
+            <div class="wc-info">
+              <h3 class="wc-company">Spotify Clone</h3>
+              <p class="wc-role">Web Developer &middot; Full Stack</p>
+            </div>
+            <a href="#" class="wc-link" aria-label="View project">
+              <i class="fas fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+          <p class="wc-date">HTML &middot; CSS &middot; JavaScript &middot; Web Audio API</p>
+          <p class="wc-desc">
+            Pixel-perfect Spotify UI clone with a fully working music player — play/pause,
+            next/previous, seekable progress bar, volume control and playlist management,
+            built entirely with vanilla JavaScript.
+          </p>
+          <div class="wc-tags">
+            <span>JavaScript</span>
+            <span>Full Stack</span>
+            <span>Clone</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════════
+       CONTACT  —  left label + aside info, right: form
+  ══════════════════════════════════════════════════════════ -->
+  <section class="section-row" id="contact">
+    <div class="section-wrap">
+
+      <div class="row-label">
+        <h2 class="section-heading">
+          <span class="sh-dark">Get</span><br />
+          <span class="sh-muted">In Touch</span>
+        </h2>
+        <p class="contact-aside">
+          I'm open to full-time roles, freelance work and interesting
+          collaborations. I typically reply within 24 hours.
+        </p>
+        <ul class="contact-details">
+          <li><i class="fas fa-envelope"></i> sreela@example.com</li>
+          <li><i class="fas fa-map-marker-alt"></i> Kerala, India</li>
+          <li><i class="fab fa-linkedin"></i> linkedin.com/in/sreelak</li>
+        </ul>
+      </div>
+
+      <div class="row-content">
+
+        <% if (message) { %>
+          <div class="form-success">
+            <i class="fas fa-check-circle"></i>
+            <%= message %>
+          </div>
+        <% } %>
+
+        <form class="contact-form" action="/contact" method="POST" data-fade>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Sreela K"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="sreela@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell me about your project or opportunity..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<%- include('partials/footer') %>
