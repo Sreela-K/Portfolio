@@ -39,7 +39,7 @@
   --font-body: 'DM Sans', system-ui, sans-serif;
 
   /* Layout */
-  --nav-h:    68px;
+  --nav-h:    73px;
   --max:      1120px;
   --gap-sec:  96px;       /* vertical padding per section */
   --r-card:   14px;       /* card border radius */
@@ -153,9 +153,6 @@ img  { max-width: 100%; display: block; }
 
 /* ══════════════════════════════════════════════════════════════
    HERO SECTION
-   Full-viewport · white bg · subtle vertical grid lines
-   Floating dark badges left + right
-   Centre: circular photo → role pills → giant name → subtitle → CTA
 ══════════════════════════════════════════════════════════════ */
 .hero {
   position: relative;
@@ -167,13 +164,44 @@ img  { max-width: 100%; display: block; }
   padding: 5rem 2rem 7rem;
   background: var(--white);
 }
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 30%;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
 
+/* LEFT SIDE */
+.hero::before {
+  left: 0;
+  background: radial-gradient(ellipse at left center,
+      var(--white) 0%,
+      var(--white) 40%,
+      rgba(255, 255, 255, 0.8) 55%,
+      rgba(255, 255, 255, 0.4) 70%,
+      transparent 100%);
+}
+
+/* RIGHT SIDE */
+.hero::after {
+  right: 0;
+  background: radial-gradient(ellipse at right center,
+      var(--white) 0%,
+      var(--white) 40%,
+      rgba(255, 255, 255, 0.8) 55%,
+      rgba(255, 255, 255, 0.4) 70%,
+      transparent 100%);
+}
 /* Vertical grid lines — GridzFolio background signature */
 .grid-lines {
   position: absolute;
   inset: 0;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(14, 1fr);
   pointer-events: none;
   z-index: 0;
 }
@@ -182,6 +210,25 @@ img  { max-width: 100%; display: block; }
   opacity: 0.55;
 }
 .grid-lines span:first-child { border-left: 1px solid var(--border); }
+
+/* Horizontal grid lines */
+.grid-lines-horizontal {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: repeat(10, 1fr);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.grid-lines-horizontal span {
+  border-bottom: 1px solid var(--border);
+  opacity: 0.55;
+}
+
+.grid-lines-horizontal span:first-child {
+  border-top: 1px solid var(--border);
+}
 
 /* ── Floating badges ── */
 .float-badge {
@@ -363,8 +410,6 @@ img  { max-width: 100%; display: block; }
 
 /* ══════════════════════════════════════════════════════════════
    TWO-COLUMN SECTION ROW
-   Identical layout for all sections below hero:
-   Left 260px sticky label  |  Right flexible content
 ══════════════════════════════════════════════════════════════ */
 .section-row {
   border-top: 1px solid var(--border);
@@ -588,6 +633,10 @@ img  { max-width: 100%; display: block; }
   color: var(--slate);
 }
 .contact-details li i { color: var(--navy); width: 15px; }
+
+.contact-details a:hover {
+  color: #2377e6;
+}
 
 /* Success message */
 .form-success {

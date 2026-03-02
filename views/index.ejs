@@ -11,8 +11,19 @@
 
     <!-- Vertical grid lines (GridzFolio signature background) -->
     <div class="grid-lines" aria-hidden="true">
+      <div class="grid-lines">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span>
+      </div>
+    </div>
+
+    <div class="grid-lines-horizontal" aria-hidden="true">
       <span></span><span></span><span></span>
       <span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+      <span></span>
     </div>
 
     <!-- Floating name badge — LEFT (dark pill with avatar) -->
@@ -57,7 +68,7 @@
 
       <!-- Subtitle -->
       <p class="hero-sub">
-        2+ years of experience transforming data into insights &amp; building elegant web experiences
+        Turning data into insights &amp; building web applications.
       </p>
 
       <!-- CTA -->
@@ -120,7 +131,6 @@
             <span class="spill">Excel</span>
             <span class="spill">Power Query</span>
             <span class="spill">Tableau</span>
-            <span class="spill">Data Modeling</span>
             <span class="spill">EDA</span>
           </div>
         </div>
@@ -137,8 +147,7 @@
             <span class="spill">EJS</span>
             <span class="spill">REST APIs</span>
             <span class="spill">Responsive Design</span>
-            <span class="spill">Flexbox</span>
-            <span class="spill">CSS Grid</span>
+            <span class="spill">Tailwind CSS</span>
             <span class="spill">Git &amp; GitHub</span>
           </div>
         </div>
@@ -152,7 +161,6 @@
             <span class="spill">Jupyter Notebook</span>
             <span class="spill">MongoDB</span>
             <span class="spill">Postman</span>
-            <span class="spill">Google Analytics</span>
           </div>
         </div>
 
@@ -163,15 +171,13 @@
 
   <!-- ══════════════════════════════════════════════════════
        WORK HISTORY / PROJECTS
-       Left: "Work History" two-tone heading
-       Right: stacked cards (logo · name · role · date · desc · pill tags)
   ══════════════════════════════════════════════════════════ -->
   <section class="section-row" id="projects">
     <div class="section-wrap">
 
       <div class="row-label">
         <h2 class="section-heading">
-          <span class="sh-dark">Work</span><br />
+          <span class="sh-dark">Work</span>
           <span class="sh-muted">History</span>
         </h2>
       </div>
@@ -192,9 +198,8 @@
           </div>
           <p class="wc-date">Power BI &middot; DAX &middot; Excel &middot; Data Modeling</p>
           <p class="wc-desc">
-            Interactive Power BI dashboard analysing Blinkit grocery sales data — revenue trends,
-            top-selling SKUs, city-wise performance and delivery metrics. Built with dynamic
-            slicers, drill-through pages and custom DAX measures.
+            Conducted a comprehensive analysis of Blinkit’s sales performance, customer satisfaction, and inventory
+            distribution using Power BI. Created an interactive dashboard to visualize key metrics and insights.
           </p>
           <div class="wc-tags">
             <span>Power BI</span>
@@ -217,9 +222,8 @@
           </div>
           <p class="wc-date">Power BI &middot; Power Query &middot; REST API &middot; Excel</p>
           <p class="wc-desc">
-            Live cricket score tracker connected to a real-time API via Power Query.
-            Displays match scores, player stats, run-rate graphs and team comparisons —
-            auto-refreshing every 30 seconds during live matches.
+           Built a real-time IPL dashboard integrating live match data via API and static visuals, enabling users to
+           track live scores, player stats, and team performance through interactive visuals and slicers.
           </p>
           <div class="wc-tags">
             <span>Power BI</span>
@@ -240,10 +244,12 @@
               <i class="fas fa-arrow-up-right-from-square"></i>
             </a>
           </div>
-          <p class="wc-date">HTML &middot; CSS &middot; Vanilla JavaScript</p>
+          <p class="wc-date">HTML &middot; CSS &middot; JavaScript</p>
           <p class="wc-desc">
-            Classic word-guessing game with animated hangman drawing, multiple word categories,
-            keyboard input support, win/lose modals and a persistent high-score tracker.
+            Developed a responsive Hangman game using HTML, CSS, and JavaScript, delivering an interactive and engaging
+            user experience. The game challenges players to guess a randomly generated word within limited attempts,
+            enhanced by a dynamic Hangman illustration that progressively appears with each incorrect guess, adding
+            suspense and visual feedback.
           </p>
           <div class="wc-tags">
             <span>JavaScript</span>
@@ -266,8 +272,8 @@
           </div>
           <p class="wc-date">HTML &middot; CSS &middot; JavaScript &middot; OpenWeatherMap API</p>
           <p class="wc-desc">
-            Real-time weather application with city search, 5-day forecast, °C/°F toggle
-            and dynamic weather-themed backgrounds. Fully responsive with a clean UI.
+            Developed a responsive weather app using HTML, CSS, and JavaScript, integrating real-time API data to
+            display temperature, weather conditions, humidity, and wind speed for selected cities.
           </p>
           <div class="wc-tags">
             <span>JavaScript</span>
@@ -288,11 +294,10 @@
               <i class="fas fa-arrow-up-right-from-square"></i>
             </a>
           </div>
-          <p class="wc-date">HTML &middot; CSS &middot; JavaScript &middot; Web Audio API</p>
+          <p class="wc-date">HTML &middot; CSS &middot; JavaScript </p>
           <p class="wc-desc">
-            Pixel-perfect Spotify UI clone with a fully working music player — play/pause,
-            next/previous, seekable progress bar, volume control and playlist management,
-            built entirely with vanilla JavaScript.
+            Built a dynamic Spotify clone using HTML, CSS, and JavaScript, featuring music playback controls, playlist
+            management, and a sleek, user-friendly interface.
           </p>
           <div class="wc-tags">
             <span>JavaScript</span>
@@ -314,7 +319,7 @@
 
       <div class="row-label">
         <h2 class="section-heading">
-          <span class="sh-dark">Get</span><br />
+          <span class="sh-dark">Get</span>
           <span class="sh-muted">In Touch</span>
         </h2>
         <p class="contact-aside">
@@ -322,9 +327,12 @@
           collaborations. I typically reply within 24 hours.
         </p>
         <ul class="contact-details">
-          <li><i class="fas fa-envelope"></i> sreela@example.com</li>
-          <li><i class="fas fa-map-marker-alt"></i> Kerala, India</li>
-          <li><i class="fab fa-linkedin"></i> linkedin.com/in/sreelak</li>
+          <li><i class="fas fa-envelope"></i> k2sreela@gmail.com</li>
+          <li><i class="fas fa-map-marker-alt"></i> Tamil Nadu, India</li>
+          <li><i class="fab fa-linkedin"></i> 
+            <a href="https://linkedin.com/in/sreela-k-205a87235" target="_blank">
+              linkedin.com/in/sreela-k-205a87235
+            </a></li>
         </ul>
       </div>
 
@@ -357,7 +365,7 @@
                 type="email"
                 id="email"
                 name="email"
-                placeholder="sreela@example.com"
+                placeholder="name@example.com"
                 required
                 autocomplete="email"
               />
