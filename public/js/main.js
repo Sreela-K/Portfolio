@@ -1,6 +1,3 @@
-/* ═══════════════════════════════════════════════════
-   SREELA K PORTFOLIO  ·  main.js
-═══════════════════════════════════════════════════ */
 
 /* ── 1. SMOOTH SCROLL FOR ALL ANCHOR LINKS ──────────── */
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
